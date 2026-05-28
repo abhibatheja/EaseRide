@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EaseRide - Smart Transport Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-route"></i>
+            EaseRide
+        </div>
+
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <nav>
+            <ul class="nav-links" id="nav-list">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Routes</a></li>
+                <li><a href="#">Pricing</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="hero">
+        <div class="hero-left">
+            <span class="hero-badge">Smart Public Transportation</span>
+            <h1>Travel Faster With EaseRide</h1>
+            <p>Find routes, compare travel options, and book smarter journeys with a modern transportation experience.</p>
+            <div class="hero-buttons">
+                <button class="primary-btn" id="exploreBtn">Explore Routes</button>
+                <button class="secondary-btn">Learn More</button>
+            </div>
+        </div>
+
+        <div class="hero-right">
+            <div class="glass-card">
+                <div class="card-top">
+                    <div>
+                        <small>From</small>
+                        <h3>Delhi</h3>
+                    </div>
+                    <i class="fa-solid fa-arrow-right"></i>
+                    <div>
+                        <small>To</small>
+                        <h3>Chandigarh</h3>
+                    </div>
+                </div>
+                <div class="card-middle">
+                    <div>
+                        <i class="fa-solid fa-bus"></i>
+                        <span>Bus</span>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-clock"></i>
+                        <span>2h 45m</span>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-wallet"></i>
+                        <span>₹499</span>
+                    </div>
+                </div>
+                <button class="book-btn">Book Now</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="planner" id="planner">
+        <div class="planner-left">
+            <h2>Plan Your Journey</h2>
+            <p>Search routes and discover the best transport options instantly.</p>
+            <div class="planner-form">
+                <input type="text" id="from" placeholder="From - Delhi">
+                <input type="text" id="to" placeholder="To - Chandigarh">
+                <select id="transport">
+                    <option>Transport Type</option>
+                    <option>Bus</option>
+                    <option>Metro</option>
+                    <option>Cab</option>
+                </select>
+                <button id="searchBtn" type="button">Find Routes</button>
+            </div>
+        </div>
+
+        <div class="planner-right">
+            <div class="route-card">
+                <div class="route-icon">
+                    <i class="fa-solid fa-bus"></i>
+                </div>
+                <div class="route-top">
+                    <h3>Delhi &rarr; Chandigarh</h3>
+                    <span>2h 45m</span>
+                </div>
+                <p>Fastest Route Available</p>
+                <div class="route-info">
+                    <div>
+                        <h4>₹499</h4>
+                        <small>Bus</small>
+                    </div>
+                    <div>
+                        <h4>09:30 AM</h4>
+                        <small>Departure</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="route-card">
+                <div class="route-icon">
+                    <i class="fa-solid fa-train-subway"></i>
+                </div>
+                <div class="route-top">
+                    <h3>Mumbai &rarr; Pune</h3>
+                    <span>1h 30m</span>
+                </div>
+                <p>Most Popular Route</p>
+                <div class="route-info">
+                    <div>
+                        <h4>₹799</h4>
+                        <small>Metro</small>
+                    </div>
+                    <div>
+                        <h4>07:15 AM</h4>
+                        <small>Departure</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <h2>Why Choose EaseRide?</h2>
+        <div class="feature-container">
+            <div class="feature-card">
+                <i class="fa-solid fa-location-dot"></i>
+                <h3>Live Tracking</h3>
+                <p>Track public transport in real time with accurate updates.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-ticket"></i>
+                <h3>Easy Booking</h3>
+                <p>Book transport tickets instantly without long queues.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-shield"></i>
+                <h3>Safe Travel</h3>
+                <p>Experience secure and reliable city transportation.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <h3>EaseRide</h3>
+        <p>Making urban transportation smarter, faster, and more comfortable.</p>
+        <div class="footer-links">
+            <a href="#">Instagram</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Twitter</a>
+        </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
